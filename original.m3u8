@@ -1,0 +1,460 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="WELT" tvg-logo="https://iptv.damisoft.de/logos/welt.png" group-title="Deutschland",WELT
+https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
+
+#EXTINF:-1 tvg-name="3sat" tvg-logo="https://iptv.damisoft.de/logos/3sat.png" group-title="Deutschland",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="tagesschau24" tvg-logo="https://iptv.damisoft.de/logos/tagesschau24.png" group-title="Deutschland",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+
+#EXTINF:-1 tvg-name="Das Erste (ARD)" tvg-logo="https://iptv.damisoft.de/logos/ard.png" group-title="Deutschland",Das Erste (ARD)
+https://dash4.antik.sk/live/test_ard_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ZDF" tvg-logo="https://iptv.damisoft.de/logos/zdf.png" group-title="Deutschland",ZDF
+https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RTL" tvg-logo="https://iptv.damisoft.de/logos/rtl.png" group-title="Deutschland",RTL
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ProSieben" tvg-logo="https://iptv.damisoft.de/logos/pro7.png" group-title="Deutschland",ProSieben
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SAT.1" tvg-logo="https://iptv.damisoft.de/logos/sat1.png" group-title="Deutschland",SAT.1
+https://dash4.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SAT.1 Gold" tvg-logo="https://iptv.damisoft.de/logos/gold.png" group-title="Deutschland",SAT.1 Gold
+https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="sixx" tvg-logo="https://iptv.damisoft.de/logos/sixx.png" group-title="Deutschland",sixx
+https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Kabel Eins" tvg-logo="https://iptv.damisoft.de/logos/kabel1.png" group-title="Deutschland",Kabel Eins
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RTL Zwei" tvg-logo="https://iptv.damisoft.de/logos/rtl2.png" group-title="Deutschland",RTL Zwei
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SUPER RTL" tvg-logo="https://iptv.damisoft.de/logos/superrtl.png" group-title="Deutschland",SUPER RTL
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NITRO" tvg-logo="https://iptv.damisoft.de/logos/nitro.png" group-title="Deutschland",NITRO
+https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="VOX" tvg-logo="https://iptv.damisoft.de/logos/vox.png" group-title="Deutschland",VOX
+https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="n-tv" tvg-logo="https://iptv.damisoft.de/logos/ntv.png" group-title="Deutschland",n-tv
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Deutsche Welle" tvg-logo="https://iptv.damisoft.de/logos/dw.png" group-title="Deutschland",Deutsche Welle
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
+
+#EXTINF:-1 tvg-name="ONE" tvg-logo="https://iptv.damisoft.de/logos/one.png" group-title="Deutschland",ONE
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+
+#EXTINF:-1 tvg-name="ARD alpha" tvg-logo="https://iptv.damisoft.de/logos/bralpha.png" group-title="Deutschland",ARD alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-name="KiKA" tvg-logo="https://iptv.damisoft.de/logos/kika.png" group-title="Deutschland",KiKA
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="WDR" tvg-logo="https://iptv.damisoft.de/logos/wdrhd.png" group-title="Deutschland",WDR
+https://dash4.antik.sk/live/test_wdr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SWR Baden-Württemberg" tvg-logo="https://iptv.damisoft.de/logos/swrbw.png" group-title="Deutschland",SWR Baden-Württemberg
+https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="BR Fernsehen" tvg-logo="https://iptv.damisoft.de/logos/br.png" group-title="Deutschland",BR Fernsehen
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-name="NDR" tvg-logo="https://iptv.damisoft.de/logos/ndr.png" group-title="Deutschland",NDR
+https://dash4.antik.sk/live/test_ndr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="MDR" tvg-logo="https://iptv.damisoft.de/logos/mdr.png" group-title="Deutschland",MDR
+https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="rbb Brandenburg" tvg-logo="https://iptv.damisoft.de/logos/rbb.png" group-title="Deutschland",rbb Brandenburg
+https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+
+#EXTINF:-1 tvg-name="hr-fernsehen" tvg-logo="https://iptv.damisoft.de/logos/hr.png" group-title="Deutschland",hr-fernsehen
+https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ZDFneo" tvg-logo="https://iptv.damisoft.de/logos/zdfneohd.png" group-title="Deutschland",ZDFneo
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="ZDFinfo" tvg-logo="https://iptv.damisoft.de/logos/zdfinfohd.png" group-title="Deutschland",ZDFinfo
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="ARTE" tvg-logo="https://iptv.damisoft.de/logos/arte.png" group-title="Deutschland",ARTE
+https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Red Bull TV" tvg-logo="https://iptv.damisoft.de/logos/redbull.png" group-title="Österreich",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-name="Grjngo" tvg-logo="https://iptv.damisoft.de/logos/grjngo.png" group-title="International",Grjngo
+https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/3000.m3u8
+
+#EXTINF:-1 tvg-name="Welt der Wunder" tvg-logo="https://iptv.damisoft.de/logos/wunder.png" group-title="Deutschland",Welt der Wunder
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DOKUSAT" tvg-logo="https://iptv.damisoft.de/logos/doku.png" group-title="Deutschland",DOKUSAT
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DW Español" tvg-logo="https://iptv.damisoft.de/logos/dw-es.png" group-title="Deutschland",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-name="Rakuten TV 2" tvg-logo="https://iptv.damisoft.de/logos/rakuten2.png" group-title="International",Rakuten TV 2
+https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/1080p/index.m3u8
+
+#EXTINF:-1 tvg-name="Rakuten TV Action" tvg-logo="https://iptv.damisoft.de/logos/rakuten1.png" group-title="International",Rakuten TV Action
+https://rakutenaa-cractiontv-rakuten-ktuot.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-cractiontv-rakuten/cb543d177f6c678d9ad43e60d0ef41a0f9661fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87ea341763a1d759f99ac7bc089655ce183503528b37b1e51ff0e14c0530a60dcef1510ca6ce0284b43aa4d385437dcee0bae744fc0d30edd62288afbdc7c6b7c595682585fb0f30cf1a9b70c438d65c3ff266ead9dd475b368fba764a9bbb71cc707cc23b348cccca4a9f22ab0f3f44335837f56733e07688b8f6996b32cde315cab58ee1b1a431950e8b097f15c3ac4362bdb043daacd07c53bb4ef1f94723eb808d229ee54d23afa5cf5a226a4dc5bf79d5c447ce37b18f6216c5558777513f70bdeb7fbd26379d6cc016a4eca65e2d24a52a0d0c40e8dcf1997f976cbe429550fc99f41948aa1c3c184cd1bcc6b9a9cb4af344c18375f429e0bf6c12dc93f8729fd9f5d71150d63a8995ecbc98b0e61321fd7d00f943512abde8d8cc7416a9f31550a9a15b3313265c230636bf66da8ca4e0ba7124ad46573ab2270ea25d1b736fcabd7e47c4a93d7d547f960f7f54792c10ba769334e11f195085a564769dffe6c6f672823245c77465111ab4ea2013d94f3ff89d7c3e615ff4f0b/71/1920x1080_6046040/index.m3u8
+
+#EXTINF:-1 tvg-name="DASDING" tvg-logo="https://iptv.damisoft.de/logos/dasding.png" group-title="Deutschland",DASDING
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-1080p-5128.m3u8
+
+#EXTINF:-1 tvg-name="Kronehit TV" tvg-logo="https://iptv.damisoft.de/logos/krone.png" group-title="Österreich",Kronehit TV
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+
+#EXTINF:-1 tvg-name="Vevo" tvg-logo="https://iptv.damisoft.de/logos/vevo.png" group-title="International",Vevo
+https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/1080p/index.m3u8
+
+#EXTINF:-1 tvg-name="XITE" tvg-logo="https://iptv.damisoft.de/logos/xite.png" group-title="International",XITE
+https://d726x48n2pd5h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/94c6af51-59d9-4d2b-94a9-8912b50e096c/3.m3u8
+
+#EXTINF:-1 tvg-name="DELUXE MUSIC" tvg-logo="https://iptv.damisoft.de/logos/deluxe.png" group-title="Deutschland",DELUXE MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-name="DELUXE RAP" tvg-logo="https://iptv.damisoft.de/logos/deluxe-rap.png" group-title="Deutschland",DELUXE RAP
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+
+#EXTINF:-1 tvg-name="Oxygen Music TV" tvg-logo="https://iptv.damisoft.de/logos/oxygen.png" group-title="Ungarn",Oxygen Music TV
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+
+#EXTINF:-1 tvg-name="Dance Television" tvg-logo="https://iptv.damisoft.de/logos/dancetv.png" group-title="International",Dance Television
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+
+#EXTINF:-1 tvg-name="Radio DEEJAY TV" tvg-logo="https://iptv.damisoft.de/logos/deejay.png" group-title="Italien",Radio DEEJAY TV
+https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8
+
+#EXTINF:-1 tvg-name="Retro Music TV" tvg-logo="https://iptv.damisoft.de/logos/retro.png" group-title="Tschechien",Retro Music TV
+https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Óčko" tvg-logo="https://iptv.damisoft.de/logos/ocko.png" group-title="Tschechien",Óčko
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Óčko Gold" tvg-logo="https://iptv.damisoft.de/logos/ockogold.png" group-title="Tschechien",Óčko Gold
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Deutsches Musik Fernsehen" tvg-logo="https://iptv.damisoft.de/logos/dmf.png" group-title="Deutschland",Deutsches Musik Fernsehen
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Volksmusik.TV" tvg-logo="https://iptv.damisoft.de/logos/volksmusik.png" group-title="Deutschland",Volksmusik.TV
+https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="SR Fernsehen" tvg-logo="https://iptv.damisoft.de/logos/sr.png" group-title="Deutschland",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+
+#EXTINF:-1 tvg-name="phoenix" tvg-logo="https://iptv.damisoft.de/logos/phoenix.png" group-title="Deutschland",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="NRWision" tvg-logo="https://iptv.damisoft.de/logos/nrw.png" group-title="Deutschland",NRWision
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/chunklist_w123255231_b8632139.m3u8
+
+#EXTINF:-1 tvg-name="Bibel TV" tvg-logo="https://iptv.damisoft.de/logos/bibeltv.png" group-title="Deutschland",Bibel TV
+https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Bibel TV 1" tvg-logo="https://iptv.damisoft.de/logos/bibeltv1.png" group-title="Deutschland",Bibel TV 1
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Bibel TV 2" tvg-logo="https://iptv.damisoft.de/logos/bibeltv2.png" group-title="Deutschland",Bibel TV 2
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="K-TV" tvg-logo="https://iptv.damisoft.de/logos/ktv.png" group-title="Deutschland",K-TV
+https://streamcdnf34-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Regio TV" tvg-logo="https://iptv.damisoft.de/logos/regiotv.png" group-title="Deutschland",Regio TV
+https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="noa4" tvg-logo="https://iptv.damisoft.de/logos/noa4.png" group-title="Deutschland",noa4
+https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+
+#EXTINF:-1 tvg-name="augsburg.tv" tvg-logo="https://iptv.damisoft.de/logos/augsburg.png" group-title="Deutschland",augsburg.tv
+https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/chunklist_b3628000.m3u8
+
+#EXTINF:-1 tvg-name="allgäu.tv" tvg-logo="https://iptv.damisoft.de/logos/alltv.png" group-title="Deutschland",allgäu.tv
+https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/chunklist_b3628000.m3u8
+
+#EXTINF:-1 tvg-name="Niederbayern TV" tvg-logo="https://iptv.damisoft.de/logos/niederbayern.png" group-title="Deutschland",Niederbayern TV
+https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/chunklist_w76984775_b3628000.m3u8
+
+#EXTINF:-1 tvg-name="L-TV" tvg-logo="https://iptv.damisoft.de/logos/ltv.png" group-title="Deutschland",L-TV
+https://live2.telvi.de/hls/l-tv_s1_hd720.m3u8
+
+#EXTINF:-1 tvg-name="OK54" tvg-logo="https://iptv.damisoft.de/logos/ok54.png" group-title="Deutschland",OK54
+https://s.ok54.de/ott/webstream/tv/webstream_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://iptv.damisoft.de/logos/motor.png" group-title="International",Motorvision TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+
+#EXTINF:-1 tvg-name="OK4" tvg-logo="https://iptv.damisoft.de/logos/ok4.png" group-title="Deutschland",OK4
+https://s.ok54.de/abr_ok4/live/ok4/live_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Flensburg TV" tvg-logo="https://iptv.damisoft.de/logos/flensburg.png" group-title="Deutschland",Flensburg TV
+https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
+
+#EXTINF:-1 tvg-name="OK Kaiserslautern" tvg-logo="https://iptv.damisoft.de/logos/kl.png" group-title="Deutschland",OK Kaiserslautern
+https://s.ok54.de/abr_okkl/webstream/okkl/webstream_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Kiel TV" tvg-logo="https://iptv.damisoft.de/logos/kiel.png" group-title="Deutschland",Kiel TV
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+
+#EXTINF:-1 tvg-name="Franken Fernsehen" tvg-logo="https://iptv.damisoft.de/logos/frankentv.png" group-title="Deutschland",Franken Fernsehen
+https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Filstalwelle" tvg-logo="https://iptv.damisoft.de/logos/filstalwelle.png" group-title="Deutschland",Filstalwelle
+https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/chunklist_w1090717082.m3u8
+
+#EXTINF:-1 tvg-name="ERZTV" tvg-logo="https://iptv.damisoft.de/logos/erztv.png" group-title="Deutschland",ERZTV
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/chunklist_w791936713.m3u8
+
+#EXTINF:-1 tvg-name="ALEX Berlin" tvg-logo="https://iptv.damisoft.de/logos/alex.png" group-title="Deutschland",ALEX Berlin
+https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/chunklist_b4192000_slGER.m3u8
+
+#EXTINF:-1 tvg-name="TV Mainfranken" tvg-logo="https://iptv.damisoft.de/logos/tvmain.png" group-title="Deutschland",TV Mainfranken
+https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="seenluft24" tvg-logo="https://iptv.damisoft.de/logos/seenluft.png" group-title="Deutschland",seenluft24
+https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/chunklist_w1930480650.m3u8
+
+#EXTINF:-1 tvg-name="Oberpfalz TV" tvg-logo="https://iptv.damisoft.de/logos/otv.png" group-title="Deutschland",Oberpfalz TV
+https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Kauf bei uns TV" tvg-logo="https://iptv.damisoft.de/logos/kauf.png" group-title="Deutschland",Kauf bei uns TV
+https://api.alpaca.t62a.com/hls/9103/stream0.m3u8
+
+#EXTINF:-1 tvg-name="München TV Sport" tvg-logo="https://iptv.damisoft.de/logos/sports.png" group-title="Deutschland",München TV Sport
+https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw1/chunks.m3u8
+
+#EXTINF:-1 tvg-name="münchen.tv" tvg-logo="https://iptv.damisoft.de/logos/muenchen.png" group-title="Deutschland",münchen.tv
+https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Deutscher Bundestag" tvg-logo="https://iptv.damisoft.de/logos/bundestag.png" group-title="Deutschland",Deutscher Bundestag
+https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TeleBielingue" tvg-logo="https://iptv.damisoft.de/logos/biel.png" group-title="Schweiz",TeleBielingue
+https://edge21.vedge.infomaniak.com/livecast/ik:backup_5/chunklist_w200636057.m3u8?spark=879065e7-de52-4d7b-a27c-b72852ae4fe2&token=
+
+#EXTINF:-1 tvg-name="TeleBärn" tvg-logo="https://iptv.damisoft.de/logos/telebaern.png" group-title="Schweiz",TeleBärn
+https://viamotionhsi.netplus.ch/live/eds/telebaern/browser-HLS8/telebaern.m3u8
+
+#EXTINF:-1 tvg-name="TeleTicino" tvg-logo="https://iptv.damisoft.de/logos/teleticino.png" group-title="Schweiz",TeleTicino
+https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
+
+#EXTINF:-1 tvg-name="oe24.TV" tvg-logo="https://iptv.damisoft.de/logos/oe24.png" group-title="Österreich",oe24.TV
+https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
+
+#EXTINF:-1 tvg-name="R9" tvg-logo="https://iptv.damisoft.de/logos/r9.png" group-title="Österreich",R9
+https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="W24" tvg-logo="https://iptv.damisoft.de/logos/w24.png" group-title="Österreich",W24
+https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DMAX" tvg-logo="https://iptv.damisoft.de/logos/dmax.png" group-title="Deutschland",DMAX
+https://viamotionhsi.netplus.ch/live/eds/dmax/browser-HLS8/dmax.m3u8
+
+#EXTINF:-1 tvg-name="ServusTV" tvg-logo="https://iptv.damisoft.de/logos/servustvhd.png" group-title="Österreich",ServusTV
+https://viamotionhsi.netplus.ch/live/eds/servustvhd/browser-HLS8/servustvhd.m3u8
+
+#EXTINF:-1 tvg-name="Die Neue Zeit TV" tvg-logo="https://iptv.damisoft.de/logos/neuezeit.png" group-title="Deutschland",Die Neue Zeit TV
+https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/manifest.m3u8
+
+#EXTINF:-1 tvg-name="Star TV" tvg-logo="https://iptv.damisoft.de/logos/star.png" group-title="Schweiz",Star TV
+https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
+
+#EXTINF:-1 tvg-name="TVP Info" tvg-logo="https://iptv.damisoft.de/logos/tvp.png" group-title="Polen",TVP Info
+https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TVP World" tvg-logo="https://iptv.damisoft.de/logos/tvp1.png" group-title="Polen",TVP World
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Tropoja TV" tvg-logo="https://iptv.damisoft.de/logos/tropo.png" group-title="Albanien",Tropoja TV
+https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Alpha TV" tvg-logo="https://iptv.damisoft.de/logos/atv.png" group-title="Griechenland",Alpha TV
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SKAI" tvg-logo="https://iptv.damisoft.de/logos/ekai.png" group-title="Griechenland",SKAI
+https://skai-live.siliconweb.com/media/cambria4/index.m3u8
+
+#EXTINF:-1 tvg-name="MEGA News" tvg-logo="https://iptv.damisoft.de/logos/meganews.png" group-title="Griechenland",MEGA News
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Panik TV" tvg-logo="https://iptv.damisoft.de/logos/panik.png" group-title="Griechenland",Panik TV
+https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Action 24" tvg-logo="https://iptv.damisoft.de/logos/action24.png" group-title="Griechenland",Action 24
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Blue Sky TV" tvg-logo="https://iptv.damisoft.de/logos/bluesky.png" group-title="Griechenland",Blue Sky TV
+https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Center TV" tvg-logo="https://iptv.damisoft.de/logos/center.png" group-title="Griechenland",Center TV
+https://eu1.streams.gr:8081/centertv/index.m3u8
+
+#EXTINF:-1 tvg-name="Dion TV" tvg-logo="https://iptv.damisoft.de/logos/dion.png" group-title="Griechenland",Dion TV
+https://rtmp.win:3650/live/diontvlive.m3u8
+
+#EXTINF:-1 tvg-name="NEA TV" tvg-logo="https://iptv.damisoft.de/logos/nea.png" group-title="Griechenland",NEA TV
+https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
+
+#EXTINF:-1 tvg-name="EWTN" tvg-logo="https://iptv.damisoft.de/logos/ewtn.png" group-title="Ungarn",EWTN
+https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
+
+#EXTINF:-1 tvg-name="Balaton TV" tvg-logo="https://iptv.damisoft.de/logos/balaton.png" group-title="Ungarn",Balaton TV
+https://stream.iptvservice.eu/hls/balatontv.m3u8
+
+#EXTINF:-1 tvg-name="TV7 Békéscsaba" tvg-logo="https://iptv.damisoft.de/logos/tv7.png" group-title="Ungarn",TV7 Békéscsaba
+https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
+
+#EXTINF:-1 tvg-name="K2" tvg-logo="https://iptv.damisoft.de/logos/k2.png" group-title="Italien",K2
+https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-39hsskpppgf72/K2_IT.m3u8
+
+#EXTINF:-1 tvg-name="Giallo" tvg-logo="https://iptv.damisoft.de/logos/giallo.png" group-title="Italien",Giallo
+https://d9fqo6nfqlv2h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ulukbrgm1n3yb/Giallo_IT.m3u8
+
+#EXTINF:-1 tvg-name="Warner TV Italia" tvg-logo="https://iptv.damisoft.de/logos/discovery.png" group-title="Italien",Warner TV Italia
+https://d24aqelmrau4kx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l1oas691aj7p2/WBTV_IT.m3u8
+
+#EXTINF:-1 tvg-name="Food Network Italia" tvg-logo="https://iptv.damisoft.de/logos/food.png" group-title="Italien",Food Network Italia
+https://dk3okdd5036kz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-o4pw0nc02sthz/Foodnetwork_IT.m3u8
+
+#EXTINF:-1 tvg-name="Motor Trend Italia" tvg-logo="https://iptv.damisoft.de/logos/motor.png" group-title="Italien",Motor Trend Italia
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883047
+
+#EXTINF:-1 tvg-name="Euronews" tvg-logo="https://iptv.damisoft.de/logos/euronews.png" group-title="International",Euronews
+https://dash3.antik.sk/live/test_euronews/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NOVE" tvg-logo="https://iptv.damisoft.de/logos/nove.png" group-title="Italien",NOVE
+https://d31mw7o1gs0dap.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y5pbi2sq9r609/NOVE_IT.m3u8
+
+#EXTINF:-1 tvg-name="NET TV" tvg-logo="https://iptv.damisoft.de/logos/nettv.png" group-title="Italien",NET TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="QVC Italia" tvg-logo="https://iptv.damisoft.de/logos/qvc.png" group-title="Italien",QVC Italia
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+
+#EXTINF:-1 tvg-name="Africa 24" tvg-logo="https://iptv.damisoft.de/logos/africa.png" group-title="International",Africa 24
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+
+#EXTINF:-1 tvg-name="Rete8 Sport" tvg-logo="https://iptv.damisoft.de/logos/rete8.png" group-title="Italien",Rete8 Sport
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Sport2U" tvg-logo="https://iptv.damisoft.de/logos/sport2u.png" group-title="Italien",Sport2U
+https://stream9.xdevel.com/video0s976916-1685/stream/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-name="CMC TV" tvg-logo="https://iptv.damisoft.de/logos/cmc.png" group-title="Kroatien",CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+
+#EXTINF:-1 tvg-name="TRT 1" tvg-logo="https://iptv.damisoft.de/logos/trt1.png" group-title="Türkei",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="TRT Haber" tvg-logo="https://iptv.damisoft.de/logos/trthaber.png" group-title="Türkei",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="TRT Türk" tvg-logo="https://iptv.damisoft.de/logos/trtturk.png" group-title="Türkei",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="Watan TV" tvg-logo="https://iptv.damisoft.de/logos/watan.png" group-title="International",Watan TV
+https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TV7 Estonia" tvg-logo="https://iptv.damisoft.de/logos/tv7.png" group-title="Estland",TV7 Estonia
+https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CNN International" tvg-logo="https://iptv.damisoft.de/logos/cnn.png" group-title="USA",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://iptv.damisoft.de/logos/trt.png" group-title="Türkei",TRT World
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Oberösterreich TV" tvg-logo="https://iptv.damisoft.de/logos/oberaustria.png" group-title="Österreich",Oberösterreich TV
+https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269.m3u8
+
+#EXTINF:-1 tvg-name="ABC News Live" tvg-logo="https://iptv.damisoft.de/logos/abcnews.png" group-title="USA",ABC News Live
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
+
+#EXTINF:-1 tvg-name="NOW 90s" tvg-logo="https://iptv.damisoft.de/logos/rocktv.png" group-title="Vereinigtes Königreich",NOW 90s
+https://rakutenaa-lightning-now90s-rakuten-2968n.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-lightning-now90s-rakuten/cb543d177f6c678d9ad43e60d0ef41a0f9661fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87ea341763a1d759e91ac7bc089655ce183503528b37b1e51ff0e14c0530a60dcef1510ca6ce1204b43aa4d6c5333dcbc5bf9204fc7d20ad962288afbdc7c31795d5b82090cb0a25ca6fee90b46d06ec3ff266ead9dd475b368fba764a9bbb71cc707cc23b348cccca4a9f22ab0f3f44335837f56733e07688b8f6996b32cde315cab58ee1b1a431950e8b097f15c3ac4362bdb043daacd07c53bb4ef1f94723eb808d229ee54d23afa5cf5a226a4dc5bf79d5c447ce37b18f6216c5558777513f70bdeb7fbd26379d6cc016a4eca65e2d24a52a0d0c40e8dcf1997f976cbe429550fc99f41948aa1c3c184cd1bcc6b9a9cb4af344c18375f429e0bf6c12dc93f8729fc975d71150d63a8995ecbc98b0e61321fd7d00f943512abde8d8cc7416a9e39550a9a15b3313265c230636bf66da8ca4e0ba7124ad46573ab2270ea25d1b736fcabd7e47c4a93d7d547f960f7f54792c10ba769334e11f195085a564769dffe6c6e612896a585455c20d96fa3f434a09c175fda2466c4e33d5af9b3/115/1920x1080_4716800/index.m3u8
+
+#EXTINF:-1 tvg-name="TV Zvezda" tvg-logo="https://iptv.damisoft.de/logos/russia.png" group-title="Russland",TV Zvezda
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NN24" tvg-logo="https://iptv.damisoft.de/logos/hh24.png" group-title="Russland",NN24
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Arhis 24" tvg-logo="https://iptv.damisoft.de/logos/russia1.png" group-title="Russland",Arhis 24
+https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
+
+#EXTINF:-1 tvg-name="3Cat Info" tvg-logo="https://iptv.damisoft.de/logos/3cat.png" group-title="Spanien",3Cat Info
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-name="NDTV India" tvg-logo="https://iptv.damisoft.de/logos/ndtv.png" group-title="Indien",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
+
+#EXTINF:-1 tvg-name="RAI Ukraine" tvg-logo="https://iptv.damisoft.de/logos/uatv.png" group-title="Ukraine",RAI Ukraine
+https://stream.rai.ua/rai/stream.m3u8
+
+#EXTINF:-1 tvg-name="Odessa TV" tvg-logo="https://iptv.damisoft.de/logos/odessa.png" group-title="Ukraine",Odessa TV
+https://live.1tv.od.ua/stream1/channel1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Carac TV 1" tvg-logo="https://iptv.damisoft.de/logos/carac1.png" group-title="Schweiz",Carac TV 1
+https://edge13.vedge.infomaniak.com/livecast/ik:event/chunklist_w1442287309.m3u8
+
+#EXTINF:-1 tvg-name="Carac TV 2" tvg-logo="https://iptv.damisoft.de/logos/carac2.png" group-title="Schweiz",Carac TV 2
+https://edge11.vedge.infomaniak.com/livecast/ik:onefmhd/chunklist_w1784512283.m3u8
+
+#EXTINF:-1 tvg-name="Carac TV 3" tvg-logo="https://iptv.damisoft.de/logos/carac3.png" group-title="Schweiz",Carac TV 3
+https://edge13.vedge.infomaniak.com/livecast/lfmhd/chunklist_w674315788.m3u8
+
+#EXTINF:-1 tvg-name="CNA TV" tvg-logo="https://iptv.damisoft.de/logos/cna.png" group-title="Albanien",CNA TV
+https://live1.mediadesk.al/cnatvlive.m3u8
+
+#EXTINF:-1 tvg-name="Syri TV" tvg-logo="https://iptv.damisoft.de/logos/syri.png" group-title="Albanien",Syri TV
+https://stream.syritv.al/live/syritv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Ora News" tvg-logo="https://iptv.damisoft.de/logos/ora.png" group-title="Albanien",Ora News
+https://live1.mediadesk.al/oranews.m3u8
+
+#EXTINF:-1 tvg-name="News24 Albania" tvg-logo="https://iptv.damisoft.de/logos/news24.png" group-title="Albanien",News24 Albania
+https://tv.balkanweb.com/news24/livestream/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Antik Info" tvg-logo="https://iptv.damisoft.de/logos/antik.png" group-title="Slowakei",Antik Info
+https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TV9" tvg-logo="https://iptv.damisoft.de/logos/tv9.png" group-title="Slowakei",TV9
+https://dash4.antik.sk/live/test_tv9/playlist.m3u8
+
+#EXTINF:-1 tvg-name="HaHa TV" tvg-logo="https://iptv.damisoft.de/logos/haha.png" group-title="Slowakei",HaHa TV
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Turbo TV" tvg-logo="https://iptv.damisoft.de/logos/turbotv.png" group-title="Slowakei",Turbo TV
+https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Français" tvg-logo="https://iptv.damisoft.de/logos/cgtnfr.png" group-title="China",CGTN Français
+https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Español" tvg-logo="https://iptv.damisoft.de/logos/cgtnes.png" group-title="China",CGTN Español
+https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Arabic" tvg-logo="https://iptv.damisoft.de/logos/cgtnar.png" group-title="China",CGTN Arabic
+https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Русский" tvg-logo="https://iptv.damisoft.de/logos/cgtnru.png" group-title="China",CGTN Русский
+https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DW Русский" tvg-logo="https://iptv.damisoft.de/logos/dw-ru.png" group-title="Deutschland",DW Русский
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/stream04/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-name="RT Deutsch" tvg-logo="https://iptv.damisoft.de/logos/rt.png" group-title="Deutschland",RT Deutsch
+https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
